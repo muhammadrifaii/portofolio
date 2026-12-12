@@ -8,7 +8,7 @@ import ProjectModal from "./components/ProjectModal/ProjectModal";
 import Aurora from "./components/Aurora/Aurora";
 import Lanyard from "./components/Lanyard/Lanyard";
 import JourneySection from "./components/Journey/JourneySection";
-import { FiMail, FiMapPin, FiArrowUpRight, FiDownload } from "react-icons/fi";
+import { FiMail, FiMapPin, FiArrowUpRight, FiDownload, FiChevronDown, FiChevronUp } from "react-icons/fi";
 import AOS from "aos";
 // import ChatRoom from "./components/ChatRoom";
 import "aos/dist/aos.css";
@@ -17,8 +17,25 @@ AOS.init({
   once: true,
 });
 
+const INITIAL_VISIBLE_PROJECTS = 6;
+
 function App() {
   const [selectedProject, setSelectedProject] = useState(null);
+  const [showAllProjects, setShowAllProjects] = useState(false);
+
+  const hasMoreProjects = listProyek.length > INITIAL_VISIBLE_PROJECTS;
+  const visibleProjects = showAllProjects
+    ? listProyek
+    : listProyek.slice(0, INITIAL_VISIBLE_PROJECTS);
+
+  const handleToggleProjects = () => {
+    if (showAllProjects) {
+      setShowAllProjects(false);
+      document.getElementById("project")?.scrollIntoView({ behavior: "smooth" });
+    } else {
+      setShowAllProjects(true);
+    }
+  };
 
   const handleProjectClick = (project) => {
     setSelectedProject(project);
@@ -285,7 +302,7 @@ function App() {
               data-aos-once="true"
             >
               <ChromaGrid
-                items={listProyek}
+                items={visibleProjects}
                 onItemClick={handleProjectClick}
                 radius={500}
                 damping={0.45}
@@ -293,6 +310,33 @@ function App() {
                 ease="power3.out"
               />
             </div>
+
+            {hasMoreProjects && (
+              <div className="mt-10 flex justify-center">
+                <button
+                  type="button"
+                  onClick={handleToggleProjects}
+                  aria-expanded={showAllProjects}
+                  className="inline-flex items-center justify-center gap-2 font-semibold bg-[#1a1a1a] py-3.5 px-7 rounded-full border border-zinc-700 hover:bg-[#242424] hover:border-violet-500/60 transition-all duration-200 cursor-pointer"
+                >
+                  <ShinyText
+                    text={
+                      showAllProjects
+                        ? "Show Less"
+                        : `Show All Projects (+${listProyek.length - INITIAL_VISIBLE_PROJECTS})`
+                    }
+                    disabled={false}
+                    speed={3}
+                    className="custom-class"
+                  />
+                  {showAllProjects ? (
+                    <FiChevronUp className="w-4 h-4 text-violet-400" />
+                  ) : (
+                    <FiChevronDown className="w-4 h-4 text-violet-400" />
+                  )}
+                </button>
+              </div>
+            )}
           </div>
         </section>
 
@@ -393,7 +437,7 @@ function App() {
                     <i className="ri-github-fill ri-xl" />
                   </a>
                   <a
-                    href="https://www.instagram.com/bungfaiq__/"
+                    href="https://www.instagram.com/bungfaiq__"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Instagram"

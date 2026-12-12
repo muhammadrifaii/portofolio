@@ -8,8 +8,12 @@ import {
   SiArduino,
   SiVite,
   SiEspressif,
+  SiVuedotjs,
+  SiNodedotjs,
+  SiExpress,
+  SiSqlite,
 } from "react-icons/si";
-import { FiCpu, FiWifi, FiTrendingUp } from "react-icons/fi";
+import { FiCpu, FiWifi, FiTrendingUp, FiShoppingBag } from "react-icons/fi";
 
 const TECH_ICON_MAP = {
   Python: SiPython,
@@ -26,6 +30,11 @@ const TECH_ICON_MAP = {
   "Machine Learning": FiCpu,
   Leaflet: SiLeaflet,
   Supabase: SiSupabase,
+  "Vue 3": SiVuedotjs,
+  "Node.js": SiNodedotjs,
+  Express: SiExpress,
+  SQLite: SiSqlite,
+  "E-Commerce": FiShoppingBag,
 };
 
 /**

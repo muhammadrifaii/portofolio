@@ -67,6 +67,27 @@ export const journeyItems = [
       "Komunitas Robotika Universitas Islam Riau",
     ],
   },
+  {
+    id: "org-iq-primatech-uir",
+    category: "organisasi",
+    categoryLabel: "Organisasi",
+    sortOrder: 4,
+    startYear: null,
+    period: "Periode akan diperbarui",
+    institution: "IQ Primatech",
+    subtitle: "Study Club Teknik Informatika, Universitas Islam Riau",
+    role: "Divisi UI/UX Design",
+    description:
+      "Berperan aktif dalam kelompok studi teknologi untuk merancang antarmuka pengguna (UI) dan pengalaman pengguna (UX) pada berbagai proyek kolaborasi aplikasi web dan mobile. Terlibat dalam kegiatan peer learning, design thinking, pembuatan wireframe hingga prototipe interaktif, serta mendukung kebutuhan visual untuk acara teknologi seperti peringatan Harteknas.",
+    highlights: [
+      "UI/UX Design",
+      "Figma",
+      "Wireframing",
+      "Prototyping",
+      "Design Thinking",
+      "User Research",
+    ],
+  },
 ];
 
 export const getJourneyByCategory = (tabId) => {

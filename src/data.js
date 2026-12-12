@@ -169,7 +169,9 @@ import Proyek3 from "/assets/proyek/proyek3.jpg";
 import Proyek4 from "/assets/proyek/proyek4-portfolio-real.jpg";
 import Proyek5 from "/assets/proyek/proyek5-karhutla-real.jpg";
 import Proyek6 from "/assets/proyek/proyek6-jalankita-real.jpg";
+import Proyek7 from "/assets/proyek/proyek7-bloom-blossom.jpg";
 
+// 6 item pertama tampil sebagai project utama; item ke-7 dan seterusnya muncul lewat tombol "Show All Projects".
 export const listProyek = [
   {
     id: 1,
@@ -205,7 +207,7 @@ export const listProyek = [
     fullDescription:"An IoT-based healthcare project developed to measure and monitor heart rate in real-time. The system connects sensors to a local web server, enabling users and healthcare providers to track data directly from a web interface. This project highlights the integration of hardware and software to create efficient medical solutions that can be applied in local clinics or personal health monitoring.",
     borderColor: "#3B82F6",
     gradient: "linear-gradient(145deg, #3B82F6, #000)",
-    url: "https://github.com/rissss21",
+    url: "https://github.com/muhammadrifaii",
     dad: "300",
   },
   {
@@ -246,5 +248,18 @@ export const listProyek = [
     gradient: "linear-gradient(180deg, #10B981, #000)",
     url: "https://github.com/muhammadrifaii/Pelaporan_kerusakanjalan",
     dad: "600",
+  },
+  {
+    id: 7,
+    image: Proyek7,
+    title: "Bloom & Blossom — Website E-Commerce Toko Bunga Online",
+    subtitle: "A modern florist e-commerce platform for custom bouquets, orders, and delivery...",
+    fullDescription:
+      "A modern and elegant florist e-commerce platform that allows customers to explore flower collections, customize bouquets, add greeting cards, manage shopping carts, and schedule deliveries. Features a complete shopping experience with customer accounts, order tracking, voucher promotions, and a dedicated admin dashboard for managing products, orders, payments, customers, and sales reports.",
+    badges: ["Vue 3", "Node.js", "Express", "SQLite", "E-Commerce"],
+    borderColor: "#3B82F6",
+    gradient: "linear-gradient(145deg, #3B82F6, #000)",
+    url: "https://github.com/muhammadrifaii/TokoOnline",
+    dad: "700",
   },
 ];
