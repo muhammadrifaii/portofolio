@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { FiMessageSquare } from "react-icons/fi";
 import { auth, loginWithGoogle, logout, db } from "../firebase";
 import { onAuthStateChanged } from "firebase/auth";
 import {
@@ -46,8 +47,11 @@ export default function ChatRoom() {
   };
 
   return (
-    <div className="bg-zinc-900 border border-gray-700 p-6 rounded-xl shadow-lg max-w-xl mx-auto mt-5">
-      <h2 className="text-2xl font-bold text-center mb-4 text-white">💬 Chat Room</h2>
+    <div className="bg-zinc-900 border border-zinc-700 p-6 rounded-xl shadow-lg w-full">
+      <h2 className="text-2xl font-bold flex items-center justify-center gap-2 mb-4 text-white">
+        <FiMessageSquare className="text-violet-400" />
+        <span>Chat Room</span>
+      </h2>
 
       {/* Header user */}
       {user && (

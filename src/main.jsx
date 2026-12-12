@@ -7,17 +7,20 @@ import Footer from './components/Footer.jsx'
 import PreLoader from './components/PreLoader.jsx'
 import "animate.css"
 import AOS from 'aos';
-import 'aos/dist/aos.css'; // You can also use <link> for styles
-// ..
-AOS.init();
+import 'aos/dist/aos.css';
+
+AOS.init({
+  once: true,
+  duration: 800,
+});
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <PreLoader/>
-    <div className = "container mx-auto px-6">
+    <PreLoader />
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 overflow-x-clip">
       <Navbar />
       <App />
-      <Footer/>
+      <Footer />
     </div>
   </StrictMode>,
 )

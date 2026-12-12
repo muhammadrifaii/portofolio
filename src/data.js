@@ -163,34 +163,38 @@ export const listTools = [
   },
 ];
 
-import Proyek1 from "/assets/proyek/proyek1.jpg";
-import Proyek2 from "/assets/proyek/proyek2.jpg";
+import Proyek1 from "/assets/proyek/proyek1-sawit-rag.png";
+import Proyek2 from "/assets/proyek/proyek2-smart-parking-real.png";
 import Proyek3 from "/assets/proyek/proyek3.jpg";
-import Proyek4 from "/assets/proyek/proyek4.jpg";
-import Proyek5 from "/assets/proyek/proyek5.jpg";
-import Proyek6 from "/assets/proyek/proyek6.jpg";
+import Proyek4 from "/assets/proyek/proyek4-portfolio-real.jpg";
+import Proyek5 from "/assets/proyek/proyek5-karhutla-real.jpg";
+import Proyek6 from "/assets/proyek/proyek6-jalankita-real.jpg";
 
 export const listProyek = [
   {
     id: 1,
     image: Proyek1,
-    title: "AIS Detection App",
-    subtitle: "A mobile application powered by Artificial Intelligence...",
-    fullDescription:"A mobile application powered by Artificial Intelligence and Machine Learning, developed to assist in the early detection of Adolescent Idiopathic Scoliosis (AIS). By analyzing patient data and patterns, the app provides predictions that can help doctors and patients take preventive measures. This project demonstrates the role of AI in modern healthcare by improving accuracy, accessibility, and efficiency in medical diagnosis.",
+    title: "Chatbot Konsultasi Budidaya Kelapa Sawit (RAG)",
+    subtitle: "An AI-powered RAG chatbot for oil palm cultivation consultation...",
+    fullDescription:
+      "An AI-powered Retrieval-Augmented Generation (RAG) chatbot built with Python for oil palm cultivation consultation. By retrieving domain-specific agronomic references and generating context-aware answers, it helps users get accurate guidance on planting, fertilization, pest management, and plantation maintenance.",
+    badges: ["Python", "AI / RAG"],
     borderColor: "#3B82F6",
     gradient: "linear-gradient(145deg, #3B82F6, #000)",
-    url: "https://github.com/rissss21",
+    url: "https://github.com/muhammadrifaii/Chatbot_Konsultasi_Budidaya_Kelapa_Sawit-RAG-",
     dad: "100",
   },
   {
     id: 2,
     image: Proyek2,
-    title: "IoT Air Quality Monitoring",
-    subtitle: "A smart IoT system designed to measure and analyze air quality...",
-    fullDescription:"A smart IoT system designed to measure and analyze air quality using sensors connected to a mobile application. The app provides real-time updates on air quality levels, empowering users to make healthier lifestyle decisions based on environmental conditions. This project showcases the potential of IoT in addressing environmental and public health issues.",
+    title: "Smart Parking IoT",
+    subtitle: "An automated IoT parking system for real-time slot monitoring and control...",
+    fullDescription:
+      "An Internet of Things (IoT)-based automated smart parking system powered by Arduino/ESP microcontrollers to monitor parking slot availability in real time and control gate access. Built with live activity tracking and a monitoring dashboard to improve parking space efficiency.",
+    badges: ["IoT", "Arduino", "ESP"],
     borderColor: "#10B981",
     gradient: "linear-gradient(180deg, #10B981, #000)",
-    url: "https://github.com/rissss21",
+    url: "https://github.com/muhammadrifaii/ParkirOtomatis1_IoT",
     dad: "200",
   },
   {
@@ -208,33 +212,39 @@ export const listProyek = [
     id: 4,
     image: Proyek4,
     title: "Personal Web Portfolio",
-    subtitle: "An interactive web portfolio showcasing my professional journey...",
-    fullDescription:"An interactive web portfolio showcasing my professional journey, skills, and projects. Designed with a clean yet modern aesthetic, the portfolio highlights my technical expertise in web development, software engineering, and IoT. The site also serves as a central hub for potential employers and collaborators to explore my works, reflecting both my creativity and technical precision.",
+    subtitle: "Muhammad Rifa'i's personal web portfolio showcasing journey, skills, and works...",
+    fullDescription:
+      "An interactive personal web portfolio built for Muhammad Rifa'i to showcase his academic and organizational journey, technical skillset, and featured projects across web development, AI/ML, and IoT. Crafted with responsive layouts, smooth transitions, and interactive 3D elements.",
+    badges: ["React", "Tailwind CSS", "Vite"],
     borderColor: "#10B981",
     gradient: "linear-gradient(180deg, #10B981, #000)",
-    url: "https://github.com/rissss21",
+    url: "https://github.com/muhammadrifaii",
     dad: "400",
   },
-    {
+  {
     id: 5,
     image: Proyek5,
-    title: "Color Blindness Detection App",
-    subtitle: "A cross-platform application available on both mobile and desktop...",
-    fullDescription:"A cross-platform application available on both mobile and desktop, created to help identify different types of color blindness through color recognition tests. The app provides users with instant results, making it useful for educational, medical, and self-assessment purposes. Its intuitive design and accessibility aim to support individuals in understanding and managing color vision deficiencies.",
+    title: "Prediksi Arah Asap Karhutla Sumatra",
+    subtitle: "A 7-day forest fire smoke direction and speed forecast for 120 Sumatra regencies...",
+    fullDescription:
+      "A 7-day forecasting system for forest and land fire (karhutla) smoke direction and wind speed across 120 regencies in Sumatra. Built using Python and AutoGluon-TimeSeries (WeightedEnsemble, DeepAR, TFT), producing structured JSON forecast outputs ready for interactive web map visualization.",
+    badges: ["Python", "AutoGluon", "Machine Learning"],
     borderColor: "#3B82F6",
     gradient: "linear-gradient(145deg, #3B82F6, #000)",
-    url: "https://github.com/rissss21",
+    url: "https://github.com/muhammadrifaii/KELOMPOK5",
     dad: "500",
   },
   {
     id: 6,
     image: Proyek6,
-    title: "Coffee Shop Website",
-    subtitle: "A fully functional website designed for a coffee shop, enabling...",
-    fullDescription:"A fully functional website designed for a coffee shop, enabling customers to explore the menu, learn about the shop’s story, and place orders online. The project focused on creating an attractive and modern interface, integrating responsive design for mobile and desktop, and ensuring smooth navigation for users. This website not only improved customer experience but also supported the coffee shop’s digital presence and business growth.",
+    title: "JalanKita Pekanbaru (Pelaporan Kerusakan Jalan)",
+    subtitle: "An interactive map-based road damage reporting platform with PUPR tracking...",
+    fullDescription:
+      "An interactive map-based road damage reporting platform built with React 19, TypeScript, Tailwind CSS, Leaflet, and Supabase. Enables citizens to submit reports with Leaflet maps, photos, and GPS coordinates, complete with an end-to-end verification workflow for Dinas PUPR and technician repair tracking.",
+    badges: ["React 19", "TypeScript", "Tailwind CSS", "Leaflet", "Supabase"],
     borderColor: "#10B981",
     gradient: "linear-gradient(180deg, #10B981, #000)",
-    url: "https://github.com/rissss21",
+    url: "https://github.com/muhammadrifaii/Pelaporan_kerusakanjalan",
     dad: "600",
   },
 ];
