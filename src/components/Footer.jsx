@@ -68,7 +68,7 @@ const Footer = () => {
             <i className="ri-youtube-fill ri-2x" />
           </a>
           <a
-            href="https://www.linkedin.com/me?trk=p_mwlite_feed-secondary_nav"
+            href="https://www.linkedin.com/in/muhammad-rifa-i-616363344/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
