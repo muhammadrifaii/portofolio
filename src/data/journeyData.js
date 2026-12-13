@@ -73,7 +73,7 @@ export const journeyItems = [
     categoryLabel: "Organisasi",
     sortOrder: 4,
     startYear: null,
-    period: "Periode akan diperbarui",
+    period: "2023 – 2025",
     institution: "IQ Primatech",
     subtitle: "Study Club Teknik Informatika, Universitas Islam Riau",
     role: "Divisi UI/UX Design",
